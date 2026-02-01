@@ -7,7 +7,7 @@ Site web pour générer automatiquement des codes d'accès uniques après paieme
 Après déploiement sur Vercel, configurez ce lien dans Chariow :
 
 ```
-https://votre-projet.vercel.app?email={{customer_email}}
+https://e-corifin-inscription-2y9n.vercel.app?email={{customer_email}}
 ```
 
 Remplacez :
